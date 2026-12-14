@@ -72,19 +72,19 @@ GitHub: "RAJESH-DA25" (https://github.com/RAJESH-DA25)
 
 1. Category-wise Sales Analysis
 
-"Category Sales" (screenshots/category-sales.png)
+"Category Sales" (Screenshot 2026-12-14 125935.png)
 
 2. Region-wise Sales Analysis
 
-"Region Sales" (screenshots/region-sales.png)
+"Region Sales" (Screenshot 2026-12-14 130028.png)
 
 3. Performance Analysis
 
-"Performance Analysis" (screenshots/performance.png)
+"Performance Analysis" (Screenshot 2026-12-14 125953.png)
 
 4. Yearly Sales Report
 
-"Yearly Sales" (screenshots/yearly-sales.png)
+"Yearly Sales" (Screenshot 2026-12-14 130201.png)
 ---
 
 ⭐ This project represents my continuous learning journey in Data Analytics.
