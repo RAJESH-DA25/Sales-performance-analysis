@@ -68,7 +68,23 @@ Rajesh V
 B.Com Graduate | Aspiring Data Analyst
 
 GitHub: "RAJESH-DA25" (https://github.com/RAJESH-DA25)
+📸 Project Screenshots
 
+1. Category-wise Sales Analysis
+
+"Category Sales" (screenshots/category-sales.png)
+
+2. Region-wise Sales Analysis
+
+"Region Sales" (screenshots/region-sales.png)
+
+3. Performance Analysis
+
+"Performance Analysis" (screenshots/performance.png)
+
+4. Yearly Sales Report
+
+"Yearly Sales" (screenshots/yearly-sales.png)
 ---
 
 ⭐ This project represents my continuous learning journey in Data Analytics.
